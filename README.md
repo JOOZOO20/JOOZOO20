@@ -4,15 +4,19 @@
 
 ---
 
-- <b>자신의 감정을 매일 기록하며 '나'자신을 알아가는 '데일리미' 링크 (1인 개발) </b> : https://apps.apple.com/kr/app/데일리미/id6747933215
+### 📱 '데일리미' iOS AppStore (1인 개발)
+
+자신의 감정을 매일 기록하며 '나'자신을 알아가는 앱, '데일리미'입니다.
+
 <div align="center">
-  <a href="https://apps.apple.com/kr/app/데일리미/id6747933215">
+  <a href="https://apps.apple.com/kr/app/데일리미/id6747933215" target="_blank">
     <img width="216" height="216" alt="logo" src="https://github.com/user-attachments/assets/957df075-504f-4557-ba19-d9f52ebee24b" />
+    <br>
+    <strong>👆 AppStore에서 '데일리미' 만나보기 👆</strong>
   </a>
 </div>
-<div align='center'>
-  (사진을 누르면 AppStore 다운로드 링크로 이동해요!)
-</div>
+
+---
 
 
 
