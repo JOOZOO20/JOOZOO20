@@ -4,15 +4,17 @@
 
 ---
 
-### 📱 '데일리미' iOS AppStore (1인 개발)
+### 📱 '데일리미' iOS AppStore (1인 개발) : DailyMe: iOS App Store (Solo Development)
 
 자신의 감정을 매일 기록하며 '나'자신을 알아가는 앱, '데일리미'입니다.
+<br>
+(DailyMe is an emotional journaling app designed to help users discover their true selves by recording daily feelings.)
 
 <div align="center">
   <a href="https://apps.apple.com/kr/app/데일리미/id6747933215" target="_blank">
     <img width="216" height="216" alt="logo" src="https://github.com/user-attachments/assets/957df075-504f-4557-ba19-d9f52ebee24b" />
     <br>
-    <strong>👆 AppStore에서 '데일리미' 만나보기 👆</strong>
+    <strong>👆 AppStore에서 '데일리미' 만나보기 (Check out 'DailyMe' on the App Store) 👆</strong>
   </a>
 </div>
 
