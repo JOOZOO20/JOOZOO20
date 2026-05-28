@@ -14,7 +14,7 @@
   <a href="https://apps.apple.com/kr/app/데일리미/id6747933215" target="_blank">
     <img width="216" height="216" alt="logo" src="https://github.com/user-attachments/assets/957df075-504f-4557-ba19-d9f52ebee24b" />
     <br>
-    <strong>👆 AppStore에서 '데일리미' 만나보기 (Check out 'DailyMe' on the App Store) 👆</strong>
+    <strong> AppStore에서 '데일리미' 만나보기 (Check out 'DailyMe' on the App Store) </strong>
   </a>
 </div>
 
